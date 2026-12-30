@@ -5,7 +5,7 @@ type: software
 authors:
   - {family-names: Craig, given-names: Michael John, orcid: "https://orcid.org/0000-0003-3721-518X"}
   - {family-names: García-Melchor, given-names: Max, orcid: "https://orcid.org/0000-0003-1348-4692"}
-license: MIT
+license-url: https://github.com/michaelcraiger/oer_active_learning/blob/main/LICENSE
 repository-code: https://github.com/michaelcraiger/oer_active_learning
 preferred-citation:
   type: article
